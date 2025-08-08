@@ -26,7 +26,6 @@ A real-time self-balancing two-wheeled robot using MPU6050 (IMU), Arduino Uno, a
 ├── LICENSE
 ├── README.md
 └── .gitignore
-```
 
 ---
 

@@ -1,0 +1,33 @@
+# === Arduino ===
+*.ino.*
+*.cpp.*
+*.pyc
+*.o
+*.d
+*.hex
+*.bin
+*.elf
+*.map
+*.log
+*.bak
+__pycache__/
+build/
+libraries/
+
+# Arduino IDE metadata
+*.sketches
+*.ino.upload
+
+# === MATLAB ===
+*.asv
+*.mex*
+*.mat
+*.fig
+*.mdl
+*.slx
+
+# === OS / Editor / Misc ===
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
